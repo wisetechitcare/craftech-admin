@@ -11,7 +11,7 @@ echo "🔍 Running pre-commit checks..."
 echo ""
 echo "▶ Checking formatting, imports & linting on staged files..."
 
-npx lint-staged
+pnpm exec lint-staged
 
 LINT_STAGED_EXIT=$?
 
